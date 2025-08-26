@@ -18,3 +18,5 @@ yarn-error.log
 /.idea
 /.vscode
 *.zip
+13-aug-2025.zip 25-july-2025.zip 26-aug-2025.zip 2-aug-2025.zip git add .gitignore git commit -m Ignore all zip files git push origin main
+*.zip
